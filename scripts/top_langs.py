@@ -23,7 +23,7 @@ Variáveis de ambiente:
   LANGS_COUNT     quantas linguagens mostrar (padrão 6)
   CARD_TITLE      título do card
   STATE_PATH      padrão profile/langs-state.json
-  OUT_PATH        padrão profile/top-langs.svg
+  OUT_PATH        padrão profile/top-langs.svg (gera top-langs-dark.svg e top-langs-light.svg)
   FULL=1          ignora o estado e refaz tudo do zero
 """
 import base64
@@ -292,9 +292,17 @@ def analyze(repo, since, seen, mine=frozenset()):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
-# ---------------------------------------------------------------- SVG (estilo tokyonight compacto)
-def render(totals):
-    """Mesmo visual do card de estatísticas (github-readme-stats, tema tokyonight, 467x195)."""
+# ---------------------------------------------------------------- SVG (roxo, versão escura e clara)
+# Mesmas cores do card de estatísticas (ver .github/workflows/update-stats.yml).
+THEMES = {
+    "dark":  {"bg": "#1b1040", "title": "#b794ff", "text": "#e2d6ff"},
+    "light": {"bg": "#f5f0ff", "title": "#6d28d9", "text": "#3b1a7a"},
+}
+
+
+def render(totals, theme):
+    """Mesmo visual do card de estatísticas (github-readme-stats, 467x195), nas cores do tema."""
+    c = THEMES[theme]
     shown = sorted(((l, v) for l, v in totals.items() if l.lower() not in IGNORED and v > 0),
                    key=lambda x: -x[1])[:LANGS_COUNT]
     total = sum(v for _, v in shown) or 1
@@ -321,9 +329,9 @@ def render(totals):
     return f"""<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId">
   <title id="titleId">{escape(TITLE)}</title>
   <style>
-    .header {{ font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; animation: fadeInAnimation 0.8s ease-in-out forwards; }}
+    .header {{ font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: {c['title']}; animation: fadeInAnimation 0.8s ease-in-out forwards; }}
     @supports(-moz-appearance: auto) {{ .header {{ font-size: 15.5px; }} }}
-    .stat {{ font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #38bdae; }}
+    .stat {{ font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: {c['text']}; }}
     @supports(-moz-appearance: auto) {{ .stat {{ font-size: 12px; }} }}
     .not_bold {{ font-weight: 400; }}
     .stagger {{ opacity: 0; animation: fadeInAnimation 0.3s ease-in-out forwards; }}
@@ -331,7 +339,7 @@ def render(totals):
     @keyframes fadeInAnimation {{ from {{ opacity: 0; }} to {{ opacity: 1; }} }}
     @keyframes growWidth {{ from {{ transform: scaleX(0); }} to {{ transform: scaleX(1); }} }}
   </style>
-  <rect x="0.5" y="0.5" rx="4.5" height="99%" width="{width - 1}" fill="#1a1b27" stroke="#e4e2e2" stroke-opacity="0"/>
+  <rect x="0.5" y="0.5" rx="4.5" height="99%" width="{width - 1}" fill="{c['bg']}" stroke="#e4e2e2" stroke-opacity="0"/>
   <g transform="translate(25, 35)"><text x="0" y="0" class="header">{escape(TITLE)}</text></g>
   <g transform="translate(25, 60)">
     <mask id="rect-mask"><rect x="0" y="0" width="{bar_w}" height="8" fill="white" rx="5"/></mask>
@@ -385,8 +393,10 @@ def main():
     state["last_run"] = started.isoformat(timespec="seconds")
 
     os.makedirs(os.path.dirname(OUT_PATH) or ".", exist_ok=True)
-    with open(OUT_PATH, "w") as f:
-        f.write(render(state["totals"]))
+    base, ext = os.path.splitext(OUT_PATH)
+    for theme in THEMES:
+        with open(f"{base}-{theme}{ext}", "w") as f:
+            f.write(render(state["totals"], theme))
     with open(STATE_PATH, "w") as f:
         json.dump(state, f, indent=1, sort_keys=True)
 

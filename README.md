@@ -1,100 +1,136 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:7B2FF7&height=190&section=header&text=Lu%C3%ADs%20Gustavo&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o&descSize=18&descAlignY=58" alt="Luís Gustavo" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95%2C100:7C3AED&height=190&section=header&text=Lu%C3%ADs%20Gustavo&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Computer%20Science%20Student&descSize=18&descAlignY=58" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065%2C100:5B21B6&height=190&section=header&text=Lu%C3%ADs%20Gustavo&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Computer%20Science%20Student&descSize=18&descAlignY=58" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065%2C100:5B21B6&height=190&section=header&text=Lu%C3%ADs%20Gustavo&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Computer%20Science%20Student&descSize=18&descAlignY=58" alt="Luís Gustavo" width="100%" />
+</picture>
 
-<a href="https://github.com/LuisGustavoDev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=7B2FF7&center=true&vCenter=true&width=720&height=40&lines=Full+Stack+Developer;APIs+com+NestJS%2C+Spring+e+Flask;Web+com+Next.js+e+mobile+com+React+Native;Pagamentos+Pix%2C+CI%2FCD+e+CDN;Estudando+Machine+Learning" alt="Typing SVG" />
-</a>
+**APIs, web & mobile apps · payments · CI/CD**
 
-<br><br>
-
-[![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo_Lattes-00599C?style=for-the-badge&logo=readthedocs&logoColor=white)](https://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K1282810J5)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lu%C3%ADs-gustavo-ribeiro-dos-santos)
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luisgustavo7310@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logoColor=white&logo=linkedin)](https://www.linkedin.com/in/lu%C3%ADs-gustavo-ribeiro-dos-santos)
+[![E-mail](https://img.shields.io/badge/E--mail-7C3AED?style=for-the-badge&logoColor=white&logo=gmail)](mailto:luisgustavo7310@gmail.com)
+[![Lattes CV](https://img.shields.io/badge/Lattes_CV-7C3AED?style=for-the-badge&logoColor=white&logo=readthedocs)](https://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K1282810J5)
 
 </div>
 
-## Sobre
+## About
 
-Sou estudante de Ciência da Computação na UniMAX e desenvolvedor full stack. Gosto de construir APIs, sistemas web e apps do banco de dados até a tela, e de entender como as coisas funcionam por dentro — inclusive o caminho até produção: testes, CI/CD, servidor e CDN.
+Computer Science student at UniMAX and full stack developer. I build APIs, web systems and mobile apps end to end, from the database to the screen, and I like owning the path to production too: tests, CI/CD, servers and CDN.
 
-Fora do código do dia a dia, tenho interesse na área acadêmica e em Machine Learning.
+Outside day-to-day work, I'm interested in academic research and Machine Learning.
 
-```ts
-const luis = {
-  papel: "Full Stack Developer",
-  estudando: ["Ciência da Computação (UniMAX)", "Machine Learning"],
-  construindo: ["APIs", "sistemas web", "apps mobile", "integrações de pagamento"],
-  gostaDe: ["lógica de programação", "banco de dados", "boas práticas", "automatizar deploy"],
-  perguntemeSobre: ["NestJS", "Next.js", "React Native", "Prisma", "GitHub Actions", "Cloudflare"],
-};
-```
+## What I've built
 
----
+- **Payments** — Pix (Brazil's instant payments) package in TypeScript with automatic failover across 4 gateways, recurring donations and bot protection.
+- **Performance** — HTML response time cut from ~265 ms to ~20 ms with Cloudflare caching, purged automatically on every deploy.
+- **Video platform** — self-hosted streaming (HLS) with direct uploads to a CDN, team workspaces with roles, A/B tests and per-campaign metrics.
+- **Migrations** — 6 sites moved from WordPress to Next.js, keeping SEO, accessibility and Core Web Vitals in check.
+- **Deploys** — automated with GitHub Actions to VPS servers, with tests and lint on every pull request.
+- **Tracking** — Meta Pixel and Conversions API, GA4, Google Tag Manager, Google Ads conversions and real-user performance metrics.
+- **APIs** — documented with Swagger, validated with Zod, plus real-time chat over WebSockets.
 
-## O que já entreguei
-
-- **Pagamentos** — pacote próprio em TypeScript para Pix, publicado no GitHub Packages, com failover automático entre gateways (InfoPago, Woovi, Pagar.me, Iugu), doação recorrente por Pix Automático e proteção anti-robô.
-- **Rastreamento e analytics** — Meta Pixel e Conversions API, GA4, Google Tag Manager, conversões do Google Ads, Microsoft Clarity, Web Vitals de campo (LCP e INP) e testes A/B.
-- **Plataforma de vídeo própria** — NestJS + Prisma no back e Next.js no painel: streaming HLS, upload direto para CDN, workspaces com papéis e permissões, testes A/B, métricas por UTM e Docker.
-- **APIs** — NestJS com Swagger, validação com Zod, MongoDB e Prisma, chat em tempo real com WebSockets e segredos fora do código.
-- **Migrações** — 6 sites levados de WordPress para Next.js com export estático, cuidando de SEO, acessibilidade e Core Web Vitals.
-- **CI/CD e infraestrutura** — GitHub Actions com testes, lint e deploy automático por SSH restrito; Nginx, PM2 e Docker em VPS; Cloudflare com cache de HTML, limpeza automática no deploy e Tiered Cache, levando o tempo de resposta do HTML de ~265 ms para ~20 ms.
-- **Fluxo de trabalho** — GitHub Flow, Conventional Commits, pull requests e testes com Jest e Vitest.
-
----
 ## Stack
-<br>
-<div align="center">
 
-<p><b>Uso no dia a dia</b></p>
-
-<img src="https://skillicons.dev/icons?i=ts,js,py,html,css,nodejs,react,nextjs,nestjs,tailwind,prisma,postgres,mysql,mongodb,npm,git,github&perline=9" alt="Uso no dia a dia" />
-
-<p>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Docker_Compose-1D63ED?logo=docker&logoColor=white" alt="Docker Compose" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Vercel-333333?logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white" alt="Jest" />
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white" alt="Vitest" />
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white" alt="Pytest" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white" alt="Nginx" />
-</p>
-
-<p><b>Já trabalhei</b></p>
-
-<img src="https://skillicons.dev/icons?i=java,spring,flask,redis" alt="Já trabalhei" />
-
-<p>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/JUnit_5-25A162?logo=junit5&logoColor=white" alt="JUnit 5" />
-</p>
-
-<p><b>Estudando</b></p>
-
-<p>
-  <img src="https://img.shields.io/badge/PM2-2B037A?logo=pm2&logoColor=white" alt="PM2" />
-  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?logo=scikitlearn&logoColor=white" alt="Machine Learning" />
-</p>
-
-</div>
-
-
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TypeScript-1b1040?logo=typescript&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/TypeScript-ede4ff?logo=typescript&logoColor=5b21b6" /><img src="https://img.shields.io/badge/TypeScript-ede4ff?logo=typescript&logoColor=5b21b6" alt="TypeScript" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JavaScript-1b1040?logo=javascript&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/JavaScript-ede4ff?logo=javascript&logoColor=5b21b6" /><img src="https://img.shields.io/badge/JavaScript-ede4ff?logo=javascript&logoColor=5b21b6" alt="JavaScript" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-1b1040?logo=python&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-ede4ff?logo=python&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Python-ede4ff?logo=python&logoColor=5b21b6" alt="Python" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/HTML5-1b1040?logo=html5&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/HTML5-ede4ff?logo=html5&logoColor=5b21b6" /><img src="https://img.shields.io/badge/HTML5-ede4ff?logo=html5&logoColor=5b21b6" alt="HTML5" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/CSS-1b1040?logo=css&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/CSS-ede4ff?logo=css&logoColor=5b21b6" /><img src="https://img.shields.io/badge/CSS-ede4ff?logo=css&logoColor=5b21b6" alt="CSS" /></picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend & mobile</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/React-1b1040?logo=react&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/React-ede4ff?logo=react&logoColor=5b21b6" /><img src="https://img.shields.io/badge/React-ede4ff?logo=react&logoColor=5b21b6" alt="React" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/React_Native-1b1040?logo=react&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/React_Native-ede4ff?logo=react&logoColor=5b21b6" /><img src="https://img.shields.io/badge/React_Native-ede4ff?logo=react&logoColor=5b21b6" alt="React Native" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Next.js-1b1040?logo=nextdotjs&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Next.js-ede4ff?logo=nextdotjs&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Next.js-ede4ff?logo=nextdotjs&logoColor=5b21b6" alt="Next.js" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Tailwind_CSS-1b1040?logo=tailwindcss&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Tailwind_CSS-ede4ff?logo=tailwindcss&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Tailwind_CSS-ede4ff?logo=tailwindcss&logoColor=5b21b6" alt="Tailwind CSS" /></picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Node.js-1b1040?logo=nodedotjs&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Node.js-ede4ff?logo=nodedotjs&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Node.js-ede4ff?logo=nodedotjs&logoColor=5b21b6" alt="Node.js" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/NestJS-1b1040?logo=nestjs&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/NestJS-ede4ff?logo=nestjs&logoColor=5b21b6" /><img src="https://img.shields.io/badge/NestJS-ede4ff?logo=nestjs&logoColor=5b21b6" alt="NestJS" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Prisma-1b1040?logo=prisma&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Prisma-ede4ff?logo=prisma&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Prisma-ede4ff?logo=prisma&logoColor=5b21b6" alt="Prisma" /></picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PostgreSQL-1b1040?logo=postgresql&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/PostgreSQL-ede4ff?logo=postgresql&logoColor=5b21b6" /><img src="https://img.shields.io/badge/PostgreSQL-ede4ff?logo=postgresql&logoColor=5b21b6" alt="PostgreSQL" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MySQL-1b1040?logo=mysql&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/MySQL-ede4ff?logo=mysql&logoColor=5b21b6" /><img src="https://img.shields.io/badge/MySQL-ede4ff?logo=mysql&logoColor=5b21b6" alt="MySQL" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MongoDB-1b1040?logo=mongodb&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/MongoDB-ede4ff?logo=mongodb&logoColor=5b21b6" /><img src="https://img.shields.io/badge/MongoDB-ede4ff?logo=mongodb&logoColor=5b21b6" alt="MongoDB" /></picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>DevOps & cloud</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-1b1040?logo=git&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Git-ede4ff?logo=git&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Git-ede4ff?logo=git&logoColor=5b21b6" alt="Git" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub_Actions-1b1040?logo=githubactions&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub_Actions-ede4ff?logo=githubactions&logoColor=5b21b6" /><img src="https://img.shields.io/badge/GitHub_Actions-ede4ff?logo=githubactions&logoColor=5b21b6" alt="GitHub Actions" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Docker-1b1040?logo=docker&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Docker-ede4ff?logo=docker&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Docker-ede4ff?logo=docker&logoColor=5b21b6" alt="Docker" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Nginx-1b1040?logo=nginx&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Nginx-ede4ff?logo=nginx&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Nginx-ede4ff?logo=nginx&logoColor=5b21b6" alt="Nginx" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PM2-1b1040?logo=pm2&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/PM2-ede4ff?logo=pm2&logoColor=5b21b6" /><img src="https://img.shields.io/badge/PM2-ede4ff?logo=pm2&logoColor=5b21b6" alt="PM2" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Linux-1b1040?logo=linux&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Linux-ede4ff?logo=linux&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Linux-ede4ff?logo=linux&logoColor=5b21b6" alt="Linux" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Cloudflare-1b1040?logo=cloudflare&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Cloudflare-ede4ff?logo=cloudflare&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Cloudflare-ede4ff?logo=cloudflare&logoColor=5b21b6" alt="Cloudflare" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Vercel-1b1040?logo=vercel&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Vercel-ede4ff?logo=vercel&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Vercel-ede4ff?logo=vercel&logoColor=5b21b6" alt="Vercel" /></picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Testing</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Jest-1b1040?logo=jest&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Jest-ede4ff?logo=jest&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Jest-ede4ff?logo=jest&logoColor=5b21b6" alt="Jest" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Vitest-1b1040?logo=vitest&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Vitest-ede4ff?logo=vitest&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Vitest-ede4ff?logo=vitest&logoColor=5b21b6" alt="Vitest" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Pytest-1b1040?logo=pytest&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Pytest-ede4ff?logo=pytest&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Pytest-ede4ff?logo=pytest&logoColor=5b21b6" alt="Pytest" /></picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Also worked with</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Java-1b1040?logo=openjdk&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Java-ede4ff?logo=openjdk&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Java-ede4ff?logo=openjdk&logoColor=5b21b6" alt="Java" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Spring-1b1040?logo=spring&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Spring-ede4ff?logo=spring&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Spring-ede4ff?logo=spring&logoColor=5b21b6" alt="Spring" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Flask-1b1040?logo=flask&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Flask-ede4ff?logo=flask&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Flask-ede4ff?logo=flask&logoColor=5b21b6" alt="Flask" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Redis-1b1040?logo=redis&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Redis-ede4ff?logo=redis&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Redis-ede4ff?logo=redis&logoColor=5b21b6" alt="Redis" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Bash-1b1040?logo=gnubash&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Bash-ede4ff?logo=gnubash&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Bash-ede4ff?logo=gnubash&logoColor=5b21b6" alt="Bash" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JUnit_5-1b1040?logo=junit5&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/JUnit_5-ede4ff?logo=junit5&logoColor=5b21b6" /><img src="https://img.shields.io/badge/JUnit_5-ede4ff?logo=junit5&logoColor=5b21b6" alt="JUnit 5" /></picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Learning</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Machine_Learning-1b1040?logo=scikitlearn&logoColor=b794ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Machine_Learning-ede4ff?logo=scikitlearn&logoColor=5b21b6" /><img src="https://img.shields.io/badge/Machine_Learning-ede4ff?logo=scikitlearn&logoColor=5b21b6" alt="Machine Learning" /></picture>
+    </td>
+  </tr>
+</table>
 
 ## GitHub
 
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <img src="./profile/stats.svg" alt="Estatísticas GitHub de 2026" height="180" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg" />
+        <img src="./profile/stats-light.svg" alt="GitHub stats" height="180" />
+      </picture>
     </td>
     <td align="center" width="50%">
-      <img src="./profile/top-langs.svg" alt="Linguagens mais usadas" height="180" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg" />
+        <img src="./profile/top-langs-light.svg" alt="Most used languages" height="180" />
+      </picture>
     </td>
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:7B2FF7&height=100&section=footer" alt="" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95%2C100:7C3AED&height=100&section=footer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065%2C100:5B21B6&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065%2C100:5B21B6&height=100&section=footer" alt="" width="100%" />
+</picture>
