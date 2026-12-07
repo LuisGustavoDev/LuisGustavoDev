@@ -1,9 +1,9 @@
 <svg width="467" height="195" viewBox="0 0 467 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId">
   <title id="titleId">Most Used Languages</title>
   <style>
-    .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; animation: fadeInAnimation 0.8s ease-in-out forwards; }
+    .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #6d28d9; animation: fadeInAnimation 0.8s ease-in-out forwards; }
     @supports(-moz-appearance: auto) { .header { font-size: 15.5px; } }
-    .stat { font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #38bdae; }
+    .stat { font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #3b1a7a; }
     @supports(-moz-appearance: auto) { .stat { font-size: 12px; } }
     .not_bold { font-weight: 400; }
     .stagger { opacity: 0; animation: fadeInAnimation 0.3s ease-in-out forwards; }
@@ -11,7 +11,7 @@
     @keyframes fadeInAnimation { from { opacity: 0; } to { opacity: 1; } }
     @keyframes growWidth { from { transform: scaleX(0); } to { transform: scaleX(1); } }
   </style>
-  <rect x="0.5" y="0.5" rx="4.5" height="99%" width="466" fill="#1a1b27" stroke="#e4e2e2" stroke-opacity="0"/>
+  <rect x="0.5" y="0.5" rx="4.5" height="99%" width="466" fill="#f5f0ff" stroke="#e4e2e2" stroke-opacity="0"/>
   <g transform="translate(25, 35)"><text x="0" y="0" class="header">Most Used Languages</text></g>
   <g transform="translate(25, 60)">
     <mask id="rect-mask"><rect x="0" y="0" width="417" height="8" fill="white" rx="5"/></mask>
