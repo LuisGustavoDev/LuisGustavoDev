@@ -34,17 +34,16 @@ jobs:
           git rev-parse --show-toplevel
           git status
 
-      - name: Definir o ano das estatísticas
-        run: echo "ANO=$(date +%Y)" >> "$GITHUB_ENV"
-
       # Duas versões do card (o README mostra a do tema de quem visita, com <picture>).
+      # Contam o período todo, desde a criação da conta: include_all_commits soma os commits de todos os anos
+      # e all_time_contribs entra no lugar do "Contributed to (last year)".
       # GRS_TOKEN: token pessoal (classic, escopos repo, read:org e read:user) para contar os commits privados.
       # Sem ele, cai no GITHUB_TOKEN e o card mostra só os commits públicos.
       - name: Gerar estatísticas (modo escuro)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=LuisGustavoDev&show_icons=true&hide_border=true&count_private=true&commits_year=${{ env.ANO }}&bg_color=1b1040&title_color=b794ff&text_color=e2d6ff&icon_color=b794ff&ring_color=986dff
+          options: username=LuisGustavoDev&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&hide=contribs&show=all_time_contribs&bg_color=1b1040&title_color=b794ff&text_color=e2d6ff&icon_color=b794ff&ring_color=986dff
           path: profile/stats-dark.svg
           token: ${{ secrets.GRS_TOKEN || secrets.GITHUB_TOKEN }}
 
@@ -52,9 +51,13 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=LuisGustavoDev&show_icons=true&hide_border=true&count_private=true&commits_year=${{ env.ANO }}&bg_color=f5f0ff&title_color=6d28d9&text_color=3b1a7a&icon_color=7c3aed&ring_color=7c3aed
+          options: username=LuisGustavoDev&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&hide=contribs&show=all_time_contribs&bg_color=f5f0ff&title_color=6d28d9&text_color=3b1a7a&icon_color=7c3aed&ring_color=7c3aed
           path: profile/stats-light.svg
           token: ${{ secrets.GRS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      # A ação não tem opção para mudar este rótulo: deixa só "Contributed to", como o "Total Commits".
+      - name: Limpar o rótulo de contribuições
+        run: sed -i 's/Contributed to (all time)/Contributed to/g' profile/stats-dark.svg profile/stats-light.svg
 
       # Analisa os SEUS commits em todos os repositórios (privados, de organizações e de terceiros).
       # A primeira execução lê o histórico inteiro; as seguintes só olham repositórios com push novo
